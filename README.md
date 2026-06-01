@@ -1,3 +1,5 @@
+Hi there Daniel. I like what you came up with there. for those three options in your suggestion.
+
 # ROGII Kaggle Recovery Workflow
 
 **Critical point:** this repository is now organized to preserve and reproduce the recovered inference baseline first, then provide a separate rebuild path for future model improvement.

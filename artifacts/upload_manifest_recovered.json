@@ -1,0 +1,20 @@
+{
+  "source_downloads": "C:\\Users\\slyki\\Downloads",
+  "artifact_root": "C:\\Users\\slyki\\OneDrive\\Desktop\\ROGIIandRolling\\kaggle-template\\output\\kaggle_artifacts_upload",
+  "core_files_present": {
+    "feature_list.txt": true,
+    "blend_weights.json": true,
+    "model_params.json": true,
+    "optuna_params.json": true
+  },
+  "model_assignments": {
+    "lightgbm-1": "C:\\Users\\slyki\\Downloads\\models.pkl",
+    "lightgbm-2": "C:\\Users\\slyki\\Downloads\\models (1).pkl",
+    "lightgbm-3": "C:\\Users\\slyki\\Downloads\\models (2).pkl"
+  },
+  "candidate_model_lrs": {
+    "C:\\Users\\slyki\\Downloads\\models.pkl": 0.025,
+    "C:\\Users\\slyki\\Downloads\\models (1).pkl": 0.02,
+    "C:\\Users\\slyki\\Downloads\\models (2).pkl": 0.03
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "artifact_spec_version": "2026-05-25",
+  "purpose": "Recovered inference artifact package for ROGII Kaggle baseline reproduction",
+  "required_core_files": [
+    "feature_list.txt",
+    "blend_weights.json",
+    "model_params.json",
+    "optuna_params.json"
+  ],
+  "accepted_model_layouts": {
+    "preferred_structured": [
+      "models/lightgbm-1/models.pkl",
+      "models/lightgbm-2/models.pkl",
+      "models/lightgbm-3/models.pkl"
+    ],
+    "fallback_flat_filenames": [
+      "models.pkl",
+      "models (1).pkl",
+      "models (2).pkl"
+    ]
+  },
+  "notes": [
+    "Do not include competition train/test CSV files in this dataset.",
+    "If multiple artifact datasets are attached in Kaggle, set ROGII_ARTIFACT_ROOT.",
+    "Fallback model filename mapping is performed using model learning-rate metadata when available."
+  ]
+}

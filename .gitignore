@@ -1,0 +1,16 @@
+output/
+outputs/
+public_artifacts/
+input/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.nbc
+*.nbi
+*.pkl
+*.zip
+*.cbm
+*.npy
+*.parquet
+*.csv
